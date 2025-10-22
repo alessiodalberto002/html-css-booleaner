@@ -1,0 +1,8 @@
+#header-bg{
+    background-color: cyan;
+    height: 150px;
+}
+
+#header-bg img{
+    height: 100%;
+}
